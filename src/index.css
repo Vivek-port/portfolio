@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 20% 4%;
+  --foreground: 210 20% 92%;
+  --primary: 160 80% 45%;
+  --primary-foreground: 220 20% 4%;
+  --secondary: 220 15% 12%;
+  --secondary-foreground: 210 20% 85%;
+  --muted: 220 15% 16%;
+  --muted-foreground: 215 15% 55%;
+  --accent: 280 70% 60%;
+  --accent-foreground: 210 20% 92%;
+  --card: 220 18% 8%;
+  --card-foreground: 210 20% 92%;
+  --border: 220 15% 18%;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: hsl(var(--primary) / 0.3);
+  color: hsl(var(--foreground));
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted));
+  border-radius: 3px;
+}
